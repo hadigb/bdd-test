@@ -1,0 +1,20 @@
+﻿server:
+  port: 8080
+  servlet:
+    context-path: /
+
+spring:
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 10MB
+  application:
+    name: BddTest
+    version: 1.0.0
+  profiles:
+    active: develop
+  autoconfigure:
+    exclude[0]: org.springframework.boot.autoconfigure.security.servlet.SecurityAutoConfiguration
+
+logging:
+  config: classpath:log4j2.yml
